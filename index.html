@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>الدولة الأردنية | التأسيس والبدايات - تلخيص الوحدة الثانية  </title>
+    <!-- Google Fonts: لعيون صبصب -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (أيقونات بدون إيموجيز) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f7f3e9 0%, #fff6e8 100%);
+            font-family: 'Tajawal', sans-serif;
+            color: #1e2a2f;
+            line-height: 1.6;
+            padding: 2rem 1.5rem;
+        }
+
+        /* حاوية رئيسية */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* الهيدر الرئيسي */
+        .hero {
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #9e2a2a, #b46532);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            display: inline-block;
+            padding: 0 1rem;
+            letter-spacing: -0.5px;
+            border-bottom: 4px solid #e0a878;
+            border-image: linear-gradient(to right, #c87a2c, #e0a878) 1;
+        }
+        .hero-sub {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #5e4b3a;
+            margin-top: 0.8rem;
+            background: rgba(224, 168, 120, 0.2);
+            display: inline-block;
+            padding: 0.3rem 1.5rem;
+            border-radius: 40px;
+            backdrop-filter: blur(2px);
+        }
+
+        /* أقسام الخريطة الذهنية - شبكة مرنة */
+        .mindmap-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        /* بطاقات الخرائط الذهنية */
+        .card {
+            background: rgba(255, 255, 245, 0.95);
+            backdrop-filter: blur(2px);
+            border-radius: 2rem;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            overflow: hidden;
+            border: 1px solid rgba(224, 168, 120, 0.4);
+        }
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 25px 40px -14px rgba(100, 60, 20, 0.2);
+            border-color: #e0a878;
+        }
+        .card-header {
+            background: linear-gradient(105deg, #f8e3cf 0%, #f5dbbc 100%);
+            padding: 1.2rem 1.5rem;
+            border-bottom: 3px solid #d9925e;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .card-header i {
+            font-size: 2rem;
+            color: #a3471f;
+        }
+        .card-header h2 {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: #3e2a23;
+            margin: 0;
+        }
+        .card-body {
+            padding: 1.5rem;
+        }
+        .mind-node {
+            margin-bottom: 1.2rem;
+            border-right: 4px solid #e0a878;
+            padding-right: 12px;
+        }
+        .mind-node h3 {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: #b1572c;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 0.5rem;
+        }
+        .mind-node h3 i {
+            font-size: 1rem;
+            color: #c57644;
+        }
+        .mind-node p, .mind-node ul {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #2c3e2f;
+        }
+        ul {
+            list-style: none;
+            padding-right: 0.5rem;
+        }
+        ul li {
+            margin-bottom: 0.45rem;
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+        }
+        ul li i {
+            color: #d98e4a;
+            font-size: 0.75rem;
+            width: 18px;
+            margin-top: 0.25rem;
+        }
+        .badge-date {
+            background: #ebd5b3;
+            color: #78481c;
+            font-size: 0.7rem;
+            font-weight: 700;
+            border-radius: 30px;
+            padding: 0.2rem 0.8rem;
+            display: inline-block;
+            margin-bottom: 6px;
+        }
+        hr {
+            margin: 1rem 0;
+            border: 0;
+            height: 1px;
+            background: linear-gradient(to left, #e0b280, transparent);
+        }
+
+        /* قسم خاص للجداول الزمنية والتسلسل */
+        .timeline-block {
+            background: #fffef7;
+            border-radius: 2rem;
+            padding: 1.8rem;
+            margin: 2rem 0;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+            border: 1px solid #eedbc8;
+        }
+        .timeline-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: #9e512c;
+            margin-bottom: 1.5rem;
+        }
+        .timeline-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+            justify-content: space-between;
+        }
+        .timeline-item {
+            background: #fef3e6;
+            border-radius: 1.5rem;
+            padding: 0.8rem 1.2rem;
+            flex: 1;
+            min-width: 150px;
+            text-align: center;
+            border-bottom: 3px solid #d9925e;
+        }
+        .timeline-item strong {
+            color: #b34e1a;
+            font-size: 1.1rem;
+        }
+
+        /* المؤتمرات الوطنية و الميثاق */
+        .charter-list {
+            background: #faf0e2;
+            border-radius: 1.2rem;
+            padding: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 2px dashed #e7c8a8;
+            font-family: 'Tajawal', monospace;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+            color: #86684b;
+        }
+        footer i {
+            color: #b96f3a;
+            margin: 0 4px;
+        }
+
+        @media (max-width: 780px) {
+            body {
+                padding: 1rem;
+            }
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            .card-header h2 {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <h1><i class="fas fa-landmark" style="margin-left: 10px; color: #c0642e;"></i> الوحدة الثانية <br> الدولة الأردنية: التأسيس والبدايات</h1>
+        <div class="hero-sub"><i class="fas fa-brain"></i> صبصب راجعي من هون 🤨</div>
+    </div>
+
+    <!-- شبكة الخرائط الذهنية الرئيسية -->
+    <div class="mindmap-grid">
+        
+        <!-- 1. النهضة العربية وبدايات الإمارة -->
+        <div class="card">
+            <div class="card-header">
+                <i class="fas fa-flag-checkered"></i>
+                <h2>امتداد النهضة العربية</h2>
+            </div>
+            <div class="card-body">
+                <div class="mind-node">
+                    <h3><i class="fas fa-star-of-life"></i> الثورة العربية الكبرى 1916</h3>
+                    <p>الشريف الحسين بن علي – مكة المكرمة 10 حزيران 1916م، طرد القوات التركية من الحجاز.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-mountain"></i> تحرير العقبة - تموز 1917</h3>
+                    <p>قوات الثورة بقيادة الأمير فيصل بن الحسين، معارك في العقبة، الجفر، الشراة، الطفيلة، وادي موسى.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-city"></i> دخول دمشق 30 أيلول 1918</h3>
+                    <p>تأسيس المملكة العربية السورية، انضمام شرقي الأردن إدارياً: ألوية الكرك، البلقاء، حوران (عجلون، إربد، جرش).</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-chalkboard-user"></i> مؤتمر سوريا العام 1919</h3>
+                    <p>استقلال سوريا، رفض وعد بلفور، مبايعة فيصل ملكاً. لجنة كنج-كرين تثبت مطالب الأهالي.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. مرحلة الضغوط ومعركة ميسلون واجتماعات التأسيس -->
+        <div class="card">
+            <div class="card-header">
+                <i class="fas fa-hand-fist"></i>
+                <h2>الانتداب & مقاومة التقسيم</h2>
+            </div>
+            <div class="card-body">
+                <div class="mind-node">
+                    <h3><i class="fas fa-gavel"></i> مؤتمر سان ريمو (نيسان 1920)</h3>
+                    <p>سوريا ولبنان تحت الانتداب الفرنسي، فلسطين وشرقي الأردن والعراق تحت الانتداب البريطاني + تطبيق وعد بلفور.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-bomb"></i> معركة ميسلون 24 تموز 1920</h3>
+                    <p>الجنرال غورو يهاجم دمشق، سقوط المملكة السورية، احتلال فرنسي.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-users"></i> اجتماع السلط (21 آب 1920)</h3>
+                    <p>مندوب بريطانيا هربرت صموئيل يدعو زعامات الأردن، إشارة لحكم ذاتي.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-list-check"></i> اجتماع أم قيس – الوثيقة الوطنية</h3>
+                    <p>12 توصية: حكومة عربية برئاسة أمير عربي، استقلال شرقي الأردن عن فلسطين، منع الهجرة اليهودية، جيش وطني، راية سورية ذات النجمة، ربط مستقبلي بسوريا.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-building"></i> الحكومات المحلية</h3>
+                    <p>عجلون (علي خلقي الشرايري)، دير يوسف، الرمثا (ناصر الزعبي)، الوسطية، عجلون برئاسة راشد الخزاعي وغيرها.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. تأسيس الإمارة واجتماع القدس واستثناء وعد بلفور -->
+        <div class="card">
+            <div class="card-header">
+                <i class="fas fa-crown"></i>
+                <h2>تأسيس إمارة شرقي الأردن</h2>
+            </div>
+            <div class="card-body">
+                <div class="mind-node">
+                    <h3><i class="fas fa-handshake"></i> اجتماع القدس (28-30 آذار 1921)</h3>
+                    <p>الأمير عبد الله بن الحسين مع وزير المستعمرات تشرشل: حكومة وطنية في شرقي الأردن برئاسة الأمير عبد الله، استقلال إداري كامل، مساعدة بريطانية، مندوب بريطاني في عمان.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-calendar-alt"></i> 11 نيسان 1921</h3>
+                    <p>تشكيل أول حكومة مركزية برئاسة رشيد طليع (رئيس مجلس المشاورين).</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-file-signature"></i> تعديل صك الانتداب 1924 (المادة 25)</h3>
+                    <p>استثناء شرقي الأردن من وعد بلفور، بفضل حنكة الأمير عبد الله.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-chart-line"></i> الاستقلال الإداري</h3>
+                    <p>زيارة الأمير عبد الله إلى لندن 1922 للمطالبة باستقلال تام، معاهدة 1923/1928 اعتراف تدريجي.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. الحياة الدستورية والقانون الأساسي والمجالس -->
+        <div class="card">
+            <div class="card-header">
+                <i class="fas fa-scale-balanced"></i>
+                <h2>تطور الحياة الدستورية</h2>
+            </div>
+            <div class="card-body">
+                <div class="mind-node">
+                    <h3><i class="fas fa-book"></i> القانون الأساسي 16 نيسان 1928</h3>
+                    <p>أول دستور أردني، مجلس تشريعي، رئيس الوزراء رئيساً للمجلس، صادق على المعاهدة الأردنية-البريطانية.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-vote-yea"></i> المجالس التشريعية (1929-1947)</h3>
+                    <p>المجلس التشريعي الأول (1929) صادق على اتفاقية 1928. المجلس الخامس (1942-1947) أبرم المعاهدة الأردنية-البريطانية وأقر دستور 1947 وتغيير الاسم إلى المملكة الأردنية الهاشمية.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-users-between"></i> الأحزاب المبكرة</h3>
+                    <p>حزب الاستقلال السوري، حزب الشعب الأردني (1927)، اللجنة التنفيذية للمؤتمر الوطني (1929)، قصر العمر وطابع نخبوي.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. المؤتمرات الوطنية والميثاق الأردني -->
+        <div class="card">
+            <div class="card-header">
+                <i class="fas fa-scroll"></i>
+                <h2>الميثاق الأردني & المؤتمرات</h2>
+            </div>
+            <div class="card-body">
+                <div class="badge-date">المؤتمر الوطني الأردني الأول 1928 - عمان</div>
+                <div class="charter-list">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> إمارة شرقي الأردن دولة عربية مستقلة ذات سيادة بحدودها الطبيعية.</li>
+                        <li><i class="fas fa-check-circle"></i> حكومة دستورية مستقلة برئاسة الأمير عبد الله وأعقابه.</li>
+                        <li><i class="fas fa-check-circle"></i> رفض وعد بلفور ورفض تحمل نفقات الاحتلال.</li>
+                        <li><i class="fas fa-check-circle"></i> عدم الاعتراف بالانتداب إلا كمساعدة فنية نزيهة.</li>
+                        <li><i class="fas fa-check-circle"></i> انتخابات نيابية وفق التمثيل الصحيح، وحكومة مسؤولة أمام المجلس.</li>
+                    </ul>
+                    <hr>
+                    <p><strong>المؤتمر الثاني 1929 – الثالث 1930 (إربد) – الرابع 1932 – الخامس 1933 عمان</strong> تمثل ولادة الحركة الوطنية الأردنية المناضلة ضد الانتداب.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6. الإدارة العامة والتقسيم الإداري والقضاء -->
+        <div class="card">
+            <div class="card-header">
+                <i class="fas fa-building-columns"></i>
+                <h2>مؤسسات الدولة الأولى</h2>
+            </div>
+            <div class="card-body">
+                <div class="mind-node">
+                    <h3><i class="fas fa-map"></i> التقسيم الإداري 1927</h3>
+                    <p>لواء عجلون (إربد، عجلون، جرش) – لواء البلقاء (السلط، عمان، مأدبا) – لواء الكرك (الكرك، الطفيلة) – لواء معان (معان، العقبة).</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-gavel"></i> السلطة القضائية (القانون الأساسي 1928)</h3>
+                    <p>محاكم مدنية (جزائية ومدنية) – محاكم دينية: شرعية إسلامية + طوائف مسيحية – محاكم خاصة.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-coins"></i> الوضع المالي</h3>
+                    <p>اعتماد على المعونة البريطانية (1921-1957)، إشراف المستشار المالي البريطاني.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-tent"></i> أول قانون بلديات 1925</h3>
+                    <p>انتخابات بلدية أولى 1925، البلدية شخص اعتباري.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7. الجيش العربي والحركة العلمية -->
+        <div class="card">
+            <div class="card-header">
+                <i class="fas fa-shield-haltered"></i>
+                <h2>الجيش العربي & التعليم</h2>
+            </div>
+            <div class="card-body">
+                <div class="mind-node">
+                    <h3><i class="fas fa-helmet-battle"></i> نواة الجيش العربي</h3>
+                    <p>قوة الدرك (400 فرد) + كتيبة الدرك الاحتياطية (150 فارس) والكتيبة النظامية، تطورت لحماية الإمارة.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-school"></i> بدايات التعليم</h3>
+                    <p>مدارس المدن والقرى، مدرسة صناعية في عمان، مدارس متنقلة للبدو (رم، باير 1934). إنشاء مركز تدريب الجيش العربي 1946 ومكافحة الأمية.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-chalkboard"></i> التعليم المهني وأهميته</h3>
+                    <p>تأسيس مدرسة صناعية عمان، التركيز على المهارات، دعم لاستقرار المجتمع.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 8. الحياة الاجتماعية والتركيبة السكانية -->
+        <div class="card">
+            <div class="card-header">
+                <i class="fas fa-people-group"></i>
+                <h2>المجتمع في عهد الإمارة</h2>
+            </div>
+            <div class="card-body">
+                <div class="mind-node">
+                    <h3><i class="fas fa-tree"></i> سكان القرى والأرياف</h3>
+                    <p>54% مستقرون في المدن والقرى، الباقي بدو رحّل. المدن الصغيرة: عمان، إربد، السلط، الكرك مراكز إدارية واقتصادية.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-hand-sparkles"></i> النسيج الاجتماعي</h3>
+                    <p>عمل بالزراعة وتربية المواشي، نشاط ثقافي وسياسي في المراكز الحضرية.</p>
+                </div>
+                <div class="mind-node">
+                    <h3><i class="fas fa-route"></i> المدارس المتنقلة للبدو</h3>
+                    <p>لضمان التعليم للبدو في الأزرق والموقر والمدورة والجفر، مدارس داخلية مجانية لتشجيع الاستقرار.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- تسلسل زمني سريع (خريطة ذهنية زمانية) -->
+    <div class="timeline-block">
+        <div class="timeline-title">
+            <i class="fas fa-timeline"></i>
+            <span>أبرز المحطات – خط زمني للحفظ السريع</span>
+        </div>
+        <div class="timeline-flex">
+            <div class="timeline-item"><strong>1916</strong><br>الثورة العربية الكبرى</div>
+            <div class="timeline-item"><strong>1917</strong><br>تحرير العقبة</div>
+            <div class="timeline-item"><strong>1918</strong><br>دخول دمشق</div>
+            <div class="timeline-item"><strong>1920</strong><br>سان ريمو + ميسلون</div>
+            <div class="timeline-item"><strong>1921</strong><br>اجتماع القدس & تأسيس الإمارة</div>
+            <div class="timeline-item"><strong>1924</strong><br>استثناء شرقي الأردن من وعد بلفور</div>
+            <div class="timeline-item"><strong>1928</strong><br>القانون الأساسي + الميثاق الأردني</div>
+            <div class="timeline-item"><strong>1946</strong><br>الاستقلال الكامل</div>
+            <div class="timeline-item"><strong>1947</strong><br>دستور & المملكة الأردنية الهاشمية</div>
+        </div>
+        <hr>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.8rem; justify-content: center; margin-top: 1rem;">
+            <span style="background:#EADBC6; border-radius:40px; padding:5px 12px;"><i class="fas-regular fa-building"></i> حكومات محلية: عجلون، دير يوسف، الرمثا</span>
+            <span style="background:#EADBC6; border-radius:40px; padding:5px 12px;"><i class="fas-regular fa-file-lines"></i> توصيات أم قيس (12 بنداً)</span>
+            <span style="background:#EADBC6; border-radius:40px; padding:5px 12px;"><i class="fas-regular fa-star"></i> الميثاق الأردني 1928 (9 بنود)</span>
+        </div>
+    </div>
+
+    <!-- ملخص القضايا المهمة -->
+    <div style="background: #ebddce; border-radius: 2rem; padding: 1.4rem 2rem; margin: 2rem 0;">
+        <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap; justify-content: space-between;">
+            <div><i class="fas fa-lightbulb" style="color:#b85c1a;"></i> <strong>رؤية الأمير عبد الله:</strong> سياسة الخطوات المتدرجة "خذ وطالب" لانتزاع الاستقلال، وإنقاذ الأردن من وعد بلفور.</div>
+            <div><i class="fas fa-people-arrows"></i> <strong>المجالس التشريعية:</strong> 1929-1947 خمسة مجالس، شهدت تطور الحياة النيابية.</div>
+            <div><i class="fas fa-mosque"></i> <strong>الهوية:</strong> راية الدولة ذات النجمة (راية الثورة العربية) حتى توحيد الراية.</div>
+        </div>
+    </div>
+
+    <!-- تذييل جميل حسب الطلب -->
+    <footer>
+        <i class="fas fa-pen-fancy"></i> تم 🦁تصميمه بواسطة مسموس <i class="fas fa-lion"></i> 
+        <span style="font-weight: 500;">| 🐰تلخيص شامل للوحدة الثانية - بالتوفيق صبصبي♡</span>
+    </footer>
+</div>
+</body>
+</html>
